@@ -1,10 +1,12 @@
+# environs kutubxonasidan foydalanish
 from environs import Env
 
-# environs kutubxonasidan foydalanish
-env = Env()
-env.read_env()
+env = Env()    # Env obyektini yaratamiz
+env.read_env() # .env fayl ichidagi o'zgaruvchilarni o‘qiymiz
 
-# .env fayl ichidan quyidagilarni o'qiymiz
-BOT_TOKEN = env.str("BOT_TOKEN")  # Bot toekn
-ADMINS = env.list("ADMINS")  # adminlar ro'yxati
-IP = env.str("ip")  # Xosting ip manzili
+# Bot konfiguratsiyasi uchun sozlamalar
+BOT_TOKEN = env.str("BOT_TOKEN", default="")  # Bot tokeni
+ADMINS = env.list("ADMINS", default=[])  # Adminlar ro‘yxati
+
+# Server konfiguratsiyasi uchun sozlamalar
+IP = env.str("IP", default="127.0.0.1")  # Xosting IP manzili
