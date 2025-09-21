@@ -13,7 +13,7 @@ It includes handlers, keyboards, states (FSM), middlewares, filters, and utiliti
 ---
 
 ## 📂 Project Structure
-
+```bash
 aiogram-bot-template/
 ├── app.py # Entry point of the bot
 ├── loader.py # Configuration, bot and dispatcher initialization
@@ -32,7 +32,7 @@ aiogram-bot-template/
 ├── middlewares/ # Middlewares for processing updates before handlers
 ├── states/ # FSM (Finite State Machine) states for dialogs
 ├── utils/ # Helper functions, services, and additional tools
-
+```
 
 ---
 
@@ -48,7 +48,7 @@ aiogram-bot-template/
    ```
 3. Create and activate a virtual environment:
    ```bash
-     python3 -m venv venv
+    python3 -m venv venv
     source venv/bin/activate   # Linux/macOS
     venv\Scripts\activate      # Windows
    ```
